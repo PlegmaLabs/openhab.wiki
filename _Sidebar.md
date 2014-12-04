@@ -4,8 +4,8 @@
 
  * [[Bindings]]
   * [[SMA sunnywebbox|sunnywebbox-binding]]
- 
-  * [[ZWave.ME|ZWaveME-Binding]]
+   * [[ZWave.ME|ZWaveME-Binding]]
+
  * [[Persistence]]
   * [[Nimbits Persistence|Nimbitis-Persistence]]
 
