@@ -1,4 +1,4 @@
-[[Features|Feature-Overview]]
+[[Plegma Features|Feature-Overview]]
  * User Interfaces
   * [[Plegma UI|plegmaUI]]
 
