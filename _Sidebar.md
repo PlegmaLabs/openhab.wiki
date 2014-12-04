@@ -3,9 +3,9 @@
   * [[Plegma UI|plegmaUI]]
 
  * [[Bindings]]
-  * [[SMA sunnywebbox Binding|sunnywebbox-binding]]
+  * [[SMA sunnywebbox|sunnywebbox-binding]]
  
-  * [[ZWave.ME Binding|ZWaveME-Binding]]
+  * [[ZWave.ME|ZWaveME-Binding]]
  * [[Persistence]]
   * [[Nimbits Persistence|Nimbitis-Persistence]]
 
