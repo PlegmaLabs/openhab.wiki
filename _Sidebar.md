@@ -4,10 +4,13 @@
 
  * [[Bindings]]
   * [[SMA sunnywebbox|sunnywebbox-binding]]
-   * [[ZWave.ME|ZWaveME-Binding]]
+  * [[Janitza UGM 96RME|janitza-binding]]
+  * [[Plugwise|plugwise-binding]]
+  * [[ZWave.ME|ZWaveME-Binding]]
 
  * [[Persistence]]
-  * [[Nimbits Persistence|Nimbitis-Persistence]]
+  * [[Plegma mysql Persistence|psql-Persistence]]
+  * [[Nimbits Persistence|nimbitis-Persistence]]
 
 Samples
  * [[Item definitions|Samples-Item-Definitions]]
